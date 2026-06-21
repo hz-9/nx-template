@@ -1,0 +1,44 @@
+# Node
+node_modules/
+.pnpm-store/
+
+# 运行时数据
+coverage/
+.cache/
+
+# 构建产物
+dist
+lib
+esm
+cjs
+*.tgz
+
+# 文档构建产物
+docs/guide
+docs/api
+docs/changelog
+docs/.vuepress/dist
+docs/.vuepress/src
+
+# 调试与日志
+*.log
+.nx/cache
+.nx/cloud.db
+nx-cloud.env
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Changesets
+.changeset/pre.json
+
+# 临时文件
+temp
+.eslintcache

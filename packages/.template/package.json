@@ -1,0 +1,42 @@
+{
+  "name": "@hz-9/<package-name>",
+  "version": "0.0.0",
+  "description": "<Package Description>",
+  "keywords": [],
+  "homepage": "https://github.com/hz-9/<repository-name>#readme",
+  "bugs": {
+    "url": "https://github.com/hz-9/<repository-name>/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hz-9/<repository-name>.git"
+  },
+  "license": "MIT",
+  "author": "Chen Zhen <hz-9@outlook.com>",
+  "type": "commonjs",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "require": "./lib/index.js",
+      "import": "./lib/index.mjs"
+    }
+  },
+  "main": "lib/index.js",
+  "module": "lib/index.mjs",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "nx build",
+    "test": "nx test",
+    "lint": "nx lint",
+    "api-report": "nx api-report"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

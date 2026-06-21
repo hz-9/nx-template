@@ -1,0 +1,20 @@
+{
+  "MD013": false,
+  "MD024": {
+    "siblings_only": true
+  },
+  "MD033": {
+    "allowed_elements": [
+      "Badge",
+      "br",
+      "table",
+      "th",
+      "tr",
+      "td",
+      "sup",
+      "sub",
+      "kbd"
+    ]
+  },
+  "MD036": false
+}

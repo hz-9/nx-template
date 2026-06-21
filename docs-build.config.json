@@ -1,0 +1,28 @@
+{
+  "site": "<repository-name>",
+  "base": "/<repository-name>/",
+  "lang": "en-US",
+  "title": "HZ 9 <Repository Title>",
+  "description": "<Repository Description>",
+  "locales": {
+    "en-US": {
+      "lang": "en-US",
+      "title": "HZ 9 <Repository Title>",
+      "description": "<Repository Description>"
+    },
+    "zh-CN": {
+      "lang": "zh-CN",
+      "title": "HZ 9 <仓库标题>",
+      "description": "<仓库描述>"
+    }
+  },
+  "output": "docs/.vuepress",
+  "scan": {
+    "packages": [
+      {
+        "name": "<package-name>",
+        "path": "packages/<package-name>"
+      }
+    ]
+  }
+}

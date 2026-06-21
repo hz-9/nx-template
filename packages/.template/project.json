@@ -1,0 +1,38 @@
+{
+  "name": "@hz-9/<package-name>",
+  "projectType": "library",
+  "sourceRoot": "packages/<package-name>/src",
+  "tags": ["scope:library"],
+  "targets": {
+    "build": {
+      "executor": "@nx/vite:build",
+      "outputs": ["{projectRoot}/lib"],
+      "options": {
+        "configFile": "{projectRoot}/vite.config.mts"
+      }
+    },
+    "test": {
+      "executor": "@nx/vite:test",
+      "options": {
+        "configFile": "{projectRoot}/vite.config.mts"
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "options": {
+        "lintFilePatterns": ["{projectRoot}/src/**/*.ts"]
+      }
+    },
+    "api-report": {
+      "executor": "nx:run-commands",
+      "options": {
+        "commands": [
+          "npx api-extractor run -c ../../config/api-extractor.json --local",
+          "npx api-documenter markdown -i temp -o docs/.markdowns"
+        ],
+        "parallel": false,
+        "cwd": "{projectRoot}"
+      }
+    }
+  }
+}

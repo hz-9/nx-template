@@ -1,0 +1,61 @@
+name: Generate GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Setup Node.js 18
+        uses: actions/setup-node@v4
+        with:
+          node-version: 18
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 8.15.9
+          run_install: false
+
+      - name: Install Dependencies
+        run: pnpm install
+
+      - name: Generate Documentation
+        run: bash ./scripts/generate-pages.sh
+
+      - name: Setup Node.js 20 for VuePress
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20.20.2
+
+      - name: Build VuePress Site
+        working-directory: docs/.vuepress
+        run: |
+          npm install
+          npm run docs:build
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs/.vuepress/dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

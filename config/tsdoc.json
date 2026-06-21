@@ -1,0 +1,25 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/tsdoc/v0/tsdoc.schema.json",
+  "tagDefinitions": [
+    {
+      "tagName": "@Author",
+      "syntaxKind": "modifier"
+    },
+    {
+      "tagName": "@Date",
+      "syntaxKind": "modifier"
+    },
+    {
+      "tagName": "@LastEditors",
+      "syntaxKind": "modifier"
+    },
+    {
+      "tagName": "@LastEditTime",
+      "syntaxKind": "modifier"
+    },
+    {
+      "tagName": "@Description",
+      "syntaxKind": "modifier"
+    }
+  ]
+}

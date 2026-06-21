@@ -1,0 +1,42 @@
+# 依赖目录
+node_modules/
+.pnpm-store/
+
+# 运行时数据
+coverage/
+
+# 构建产物
+dist
+lib
+esm
+cjs
+*.tgz
+
+# 文档构建产物
+docs/guide
+docs/api
+docs/changelog
+docs/.vuepress/dist
+docs/.vuepress/src
+
+# 调试与日志
+*.log
+.nx/cloud.db
+nx-cloud.env
+
+# IDE
+.idea/
+*.swp
+
+# Changesets
+.changeset/pre.json
+
+# 临时文件
+temp
+.eslintcache
+
+# Rush.js（迁移遗留）
+common/
+hefts/
+libraries/
+rush.json

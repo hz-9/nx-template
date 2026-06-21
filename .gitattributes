@@ -1,0 +1,3 @@
+pnpm-lock.yaml merge=text
+*.lock merge=binary
+*.json linguist-language=JSON-with-Comments
